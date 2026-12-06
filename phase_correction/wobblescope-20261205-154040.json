@@ -1,0 +1,193 @@
+{
+ "type": "wobblescope",
+ "session": "20261205-154040",
+ "wobblescope": {
+  "url": "http://127.0.0.1:7140/api",
+  "version": "0.4.4"
+ },
+ "request": {
+  "min_speed": 2.0,
+  "max_speed": 200.0,
+  "speed_increment": 2.0,
+  "size": 100.0,
+  "z_height": 20.0,
+  "accel": 3000.0,
+  "travel_speed": 120.0,
+  "chips": [
+   "beacon"
+  ]
+ },
+ "pairs": 2,
+ "warmup": true,
+ "error": null,
+ "runs": [
+  {
+   "arm": "warm",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "temperatures": {
+     "heater_bed": 51.0,
+     "extruder": 45.3
+    }
+   },
+   "start": "2026-12-05 15:40:40",
+   "session_id": "vibrations-20261205T204040Z",
+   "end": "2026-12-05 15:54:06",
+   "outcome": "complete",
+   "bytes": 25660138,
+   "sha256": "0473b09a17a5d39cc8acf7347fe3ad4bcf4dd2f0d06ff32ebb9450712051447f",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "temperatures": {
+     "heater_bed": 44.2,
+     "extruder": 41.0
+    }
+   },
+   "start": "2026-12-05 15:54:06",
+   "session_id": "vibrations-20261205T205406Z",
+   "end": "2026-12-05 16:07:32",
+   "outcome": "complete",
+   "bytes": 25799028,
+   "sha256": "d19029522bb119d6b860eac19a8d3aa67eec72c46fe73b445d7751387451ddca",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "temperatures": {
+     "heater_bed": 39.6,
+     "extruder": 37.6
+    }
+   },
+   "start": "2026-12-05 16:07:32",
+   "session_id": "vibrations-20261205T210732Z",
+   "end": "2026-12-05 16:20:58",
+   "outcome": "complete",
+   "bytes": 25173364,
+   "sha256": "e9fc4562197d1ee2de4aa3e4e6cf21d5a19a93d4290b95c36dc8218a588e8147",
+   "pinned": true
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "temperatures": {
+     "heater_bed": 36.1,
+     "extruder": 34.9
+    }
+   },
+   "start": "2026-12-05 16:20:58",
+   "session_id": "vibrations-20261205T212058Z",
+   "end": "2026-12-05 16:34:24",
+   "outcome": "complete",
+   "bytes": 23236230,
+   "sha256": "0570def433fa49c9476e8a05af46dd68da92d39aaa59fe926881428d8b2b3798",
+   "pinned": true
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "temperatures": {
+     "heater_bed": 33.7,
+     "extruder": 33.0
+    }
+   },
+   "start": "2026-12-05 16:34:24",
+   "session_id": "vibrations-20261205T213424Z",
+   "end": "2026-12-05 16:47:50",
+   "outcome": "complete",
+   "bytes": 24044371,
+   "sha256": "36c27d9dd12842ebcc782611264e46350cbff7a18db7f32382f86134293f8dce",
+   "pinned": true
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-05 16:47:52",
+  "plugin": "0.12.2",
+  "software": "v2026.12.00-1-gd13618c6",
+  "firmware": "Kalico",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "wavetable": "default",
+    "run_current": 0.79,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.00625,
+    "dir_inverted": true,
+    "phases": 128,
+    "driver": "tmc5160",
+    "mres": 3,
+    "intpol": 1,
+    "toff": 4,
+    "hstrt": 7,
+    "hend": 9,
+    "tbl": 1,
+    "tpfd": 3,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 0,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "wavetable": "default",
+    "run_current": 0.79,
+    "period_mm": 0.8
+   }
+  }
+ }
+}
